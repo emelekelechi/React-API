@@ -1,8 +1,8 @@
-# User Management System
+# User Application Management System
 
 A React + TypeScript application that fetches user data from an external API, stores it in Redux Toolkit, and provides full user management functionality including viewing, adding, editing, and deleting users.
 
-## Features
+## Features Involved
 
 * Fetch users from JSONPlaceholder API
 * Global state management using Redux Toolkit
@@ -176,4 +176,4 @@ This project demonstrates:
 
 ## Author
 
-Developed by **INIMONEY TECHBOSS** as part of a React and Redux Toolkit learning project.
+Developed by **Kelex Technologies** as part of a React API PROJECT.
